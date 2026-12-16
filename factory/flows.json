@@ -1,0 +1,50 @@
+{
+  "_comment": "BUILDER-OWNED. Steps the factory replays on the emulator. Each flow starts from a fresh launch. Step kinds: tap (visible text or content description), type (text into the focused field), back, wait_for (text must appear), shot (screenshot name, max 4 across all flows).",
+  "flows": [
+    {"name": "courses", "steps": [
+      {"wait_for": "No courses yet. Tap Add Course."},
+      {"tap": "Add Course"},
+      {"tap": "Course name"},
+      {"type": "Math"},
+      {"tap": "Credits"},
+      {"type": "3"},
+      {"tap": "Save"},
+      {"wait_for": "GPA 4.00"},
+      {"tap": "Add Course"},
+      {"tap": "Course name"},
+      {"type": "English"},
+      {"tap": "Credits"},
+      {"type": "3"},
+      {"tap": "Grade: A"},
+      {"tap": "B"},
+      {"tap": "Save"},
+      {"wait_for": "GPA 3.50"},
+      {"shot": "01-courses"},
+      {"tap": "Math"},
+      {"tap": "Delete"},
+      {"wait_for": "GPA 3.00"},
+      {"shot": "02-after-delete"}
+    ]},
+    {"name": "semesters", "steps": [
+      {"wait_for": "GPA 3.00"},
+      {"tap": "Semesters"},
+      {"wait_for": "Overall GPA 3.00"},
+      {"tap": "New Semester"},
+      {"tap": "Semester name"},
+      {"type": "Spring"},
+      {"tap": "Create"},
+      {"wait_for": "Spring"},
+      {"shot": "03-semesters"},
+      {"tap": "Back to courses"},
+      {"wait_for": "No courses yet. Tap Add Course."}
+    ]},
+    {"name": "invalid", "steps": [
+      {"wait_for": "Add Course"},
+      {"tap": "Add Course"},
+      {"tap": "Credits"},
+      {"type": "0"},
+      {"wait_for": "Enter credits above 0"},
+      {"shot": "04-invalid"}
+    ]}
+  ]
+}

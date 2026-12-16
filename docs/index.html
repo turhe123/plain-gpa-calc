@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Easy GPA Calc: free, ad-free Android app</title>
+<meta name="description" content="Enter courses with grades and credits to see your semester and overall GPA, offline and ad-free. Free, open source, no ads, no trackers, no internet permission.">
+<meta property="og:title" content="Easy GPA Calc">
+<meta property="og:description" content="Enter courses with grades and credits to see your semester and overall GPA, offline and ad-free.">
+<meta property="og:image" content="https://turhe123.github.io/plain-gpa-calc/screenshots/01-courses.png">
+<link rel="canonical" href="https://turhe123.github.io/plain-gpa-calc/">
+<style>
+:root{--bg:#f7f8f6;--fg:#17201c;--muted:#5b6661;--card:#fff;--line:#dfe4e0;--accent:#1f6f5c;--on:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#101513;--fg:#e9efec;--muted:#9aa7a1;--card:#18201d;--line:#2a3430;--accent:#6fd0b6;--on:#06231b}}
+*{box-sizing:border-box}body{margin:0;font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
+main{max-width:980px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:0 0 12px;letter-spacing:-.02em}
+h2{font-size:1.3rem;margin:44px 0 12px}
+.lead{font-size:1.2rem;color:var(--muted);max-width:40ch;margin:0 0 24px}
+.hero{display:grid;gap:36px;grid-template-columns:1fr;align-items:center}
+@media (min-width:760px){.hero{grid-template-columns:1.1fr .9fr}}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 16px}
+.btn{display:inline-block;padding:13px 20px;border-radius:12px;text-decoration:none;font-weight:600;border:1.5px solid var(--accent);color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--on)}
+.btn:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+.facts{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.facts li{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 12px;font-size:.9rem;color:var(--muted)}
+.phone{justify-self:center;width:min(280px,70vw);border-radius:28px;border:1px solid var(--line);box-shadow:0 18px 50px rgba(0,0,0,.18)}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}
+.shots img{width:100%;border-radius:18px;border:1px solid var(--line)}
+ul.feat{padding-left:1.2em;max-width:65ch}
+.note{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;max-width:70ch;color:var(--muted)}
+a{color:var(--accent)}footer{margin-top:56px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:18px}
+ol{max-width:65ch}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+<div>
+<h1>Easy GPA Calc</h1>
+<p class="lead">Enter courses with grades and credits to see your semester and overall GPA, offline and ad-free.</p>
+<div class="btns">
+<a class="btn primary" href="https://github.com/turhe123/plain-gpa-calc/releases/latest/download/plain-gpa-calc.apk">Download APK</a>
+<a class="btn" href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/turhe123/plain-gpa-calc">Add to Obtainium</a>
+<a class="btn" href="https://github.com/turhe123/plain-gpa-calc">Source on GitHub</a>
+</div>
+<ul class="facts"><li>Free</li><li>Open source (MIT)</li><li>No ads</li><li>No trackers</li><li>No internet permission</li><li>Android 8+</li></ul>
+</div>
+<picture><source srcset="screenshots/01-courses-dark.png" media="(prefers-color-scheme:dark)"><img class="phone" src="screenshots/01-courses.png" alt="Easy GPA Calc main screen"></picture>
+</section>
+
+<h2>What it does</h2>
+<ul class="feat">
+<li>Add a course with an optional name, a letter grade (A to F, including plus and minus grades) and credits. Credits can be decimals, from above 0 up to 20.</li>
+<li>Shows the GPA for the current semester on a 4.0 scale, and updates it as you add, edit or delete courses.</li>
+<li>Tap any course to change its name, grade or credits, or to delete it.</li>
+<li>Keep several semesters. The Semesters screen lists each semester&#x27;s GPA and an overall GPA that counts every course in every semester.</li>
+<li>Saves your data on the phone and loads it again when you reopen the app.</li>
+<li>Follows the system light or dark theme, and uses your wallpaper colors on Android 12 and newer.</li>
+</ul>
+
+<h2>Screenshots</h2>
+<div class="shots">
+<img src="screenshots/01-courses.png" alt="Easy GPA Calc screenshot 1" loading="lazy">
+<img src="screenshots/02-after-delete.png" alt="Easy GPA Calc screenshot 2" loading="lazy">
+<img src="screenshots/03-semesters.png" alt="Easy GPA Calc screenshot 3" loading="lazy">
+<img src="screenshots/04-invalid.png" alt="Easy GPA Calc screenshot 4" loading="lazy">
+<img src="screenshots/01-courses-dark.png" alt="Easy GPA Calc screenshot 5" loading="lazy">
+<img src="screenshots/02-after-delete-dark.png" alt="Easy GPA Calc screenshot 6" loading="lazy">
+<img src="screenshots/03-semesters-dark.png" alt="Easy GPA Calc screenshot 7" loading="lazy">
+<img src="screenshots/04-invalid-dark.png" alt="Easy GPA Calc screenshot 8" loading="lazy">
+</div>
+
+<h2>How to install</h2>
+<ol>
+<li>Tap <a href="https://github.com/turhe123/plain-gpa-calc/releases/latest/download/plain-gpa-calc.apk">Download APK</a> on your Android phone.</li>
+<li>Open the downloaded file. The first time, Android asks you to allow installs from your browser: allow it.</li>
+<li>Tap Install. For automatic updates, add this app to <a href="https://obtainium.imranr.dev/">Obtainium</a> with the button above.</li>
+</ol>
+
+<h2>Privacy</h2>
+<p class="note">Easy GPA Calc does not request the internet permission, so nothing you enter can leave your phone. No account, no analytics, no ads. It requests no permissions at all.</p>
+
+<h2>Built with AI</h2>
+<p class="note">Written by Claude Code inside an automated pipeline, as a clean-room implementation. Before release it passed unit tests, Android Lint and scripted tap, rotation and random-tap tests on Android 8 and Android 16 emulators. It has had less human review than hand-written software: <a href="https://github.com/turhe123/android-apps/issues/new?template=bug.yml">report a problem</a>.</p>
+
+<footer>A free alternative to GPA Calculator apps on Google Play. More free apps: <a href="https://turhe123.github.io/android-apps/">Android</a> · <a href="https://turhe123.github.io/mac-apps/">Mac</a> · <a href="https://turhe123.github.io/web-tools/">Web</a> · <a href="https://ko-fi.com/leodavidai">Support on Ko-fi</a> · MIT © Or Davidai Bachar</footer>
+</main>
+</body>
+</html>
